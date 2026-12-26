@@ -12,6 +12,7 @@ const sourceSerif = Source_Serif_4({
   subsets: ['latin'],
   variable: '--font-source-serif',
   display: 'swap',
+  preload: false, // two fonts hold back the first screen on a slow phone
 });
 
 export const metadata: Metadata = {
